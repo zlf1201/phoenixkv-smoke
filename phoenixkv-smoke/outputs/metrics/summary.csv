@@ -1,0 +1,5 @@
+method,n,answer_present_rate,avg_prompt_tokens
+full_context,100,1.0,138.8
+sliding_window,100,1.0,138.8
+phoenix_no_rehydrate,100,1.0,138.8
+phoenix_rehydrate_sim,100,1.0,174.5

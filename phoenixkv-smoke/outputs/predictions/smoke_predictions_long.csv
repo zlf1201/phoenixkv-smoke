@@ -1,0 +1,401 @@
+sample_id,anchor_type,method,prediction,answer,exact_match,retrieval_hit,prompt_tokens_approx,extra_tokens
+number_000,number,full_context,2824,2824,1,,2190,1166
+number_000,number,sliding_window,UNKNOWN,2824,0,,1024,0
+number_000,number,phoenix_no_rehydrate,UNKNOWN,2824,0,,1024,0
+number_000,number,phoenix_rehydrate_sim,2824,2824,1,1,1124,100
+number_001,number,full_context,4176,4176,1,,2203,1179
+number_001,number,sliding_window,UNKNOWN,4176,0,,1024,0
+number_001,number,phoenix_no_rehydrate,UNKNOWN,4176,0,,1024,0
+number_001,number,phoenix_rehydrate_sim,4176,4176,1,1,1152,128
+number_002,number,full_context,5732,5732,1,,2326,1302
+number_002,number,sliding_window,UNKNOWN,5732,0,,1024,0
+number_002,number,phoenix_no_rehydrate,UNKNOWN,5732,0,,1024,0
+number_002,number,phoenix_rehydrate_sim,5732,5732,1,1,1128,104
+number_003,number,full_context,1144,1144,1,,2141,1117
+number_003,number,sliding_window,UNKNOWN,1144,0,,1024,0
+number_003,number,phoenix_no_rehydrate,UNKNOWN,1144,0,,1024,0
+number_003,number,phoenix_rehydrate_sim,1144,1144,1,1,1127,103
+number_004,number,full_context,8201,8201,1,,2194,1170
+number_004,number,sliding_window,UNKNOWN,8201,0,,1024,0
+number_004,number,phoenix_no_rehydrate,UNKNOWN,8201,0,,1024,0
+number_004,number,phoenix_rehydrate_sim,8201,8201,1,1,1136,112
+number_005,number,full_context,5145,5145,1,,2146,1122
+number_005,number,sliding_window,UNKNOWN,5145,0,,1024,0
+number_005,number,phoenix_no_rehydrate,UNKNOWN,5145,0,,1024,0
+number_005,number,phoenix_rehydrate_sim,5145,5145,1,1,1125,101
+number_006,number,full_context,6947,6947,1,,2196,1172
+number_006,number,sliding_window,UNKNOWN,6947,0,,1024,0
+number_006,number,phoenix_no_rehydrate,UNKNOWN,6947,0,,1024,0
+number_006,number,phoenix_rehydrate_sim,6947,6947,1,1,1125,101
+number_007,number,full_context,7925,7925,1,,2241,1217
+number_007,number,sliding_window,UNKNOWN,7925,0,,1024,0
+number_007,number,phoenix_no_rehydrate,UNKNOWN,7925,0,,1024,0
+number_007,number,phoenix_rehydrate_sim,7925,7925,1,1,1139,115
+number_008,number,full_context,1817,1817,1,,2193,1169
+number_008,number,sliding_window,UNKNOWN,1817,0,,1024,0
+number_008,number,phoenix_no_rehydrate,UNKNOWN,1817,0,,1024,0
+number_008,number,phoenix_rehydrate_sim,1817,1817,1,1,1132,108
+number_009,number,full_context,8790,8790,1,,2184,1160
+number_009,number,sliding_window,UNKNOWN,8790,0,,1024,0
+number_009,number,phoenix_no_rehydrate,UNKNOWN,8790,0,,1024,0
+number_009,number,phoenix_rehydrate_sim,8790,8790,1,1,1134,110
+number_010,number,full_context,6972,6972,1,,2186,1162
+number_010,number,sliding_window,UNKNOWN,6972,0,,1024,0
+number_010,number,phoenix_no_rehydrate,UNKNOWN,6972,0,,1024,0
+number_010,number,phoenix_rehydrate_sim,6972,6972,1,1,1152,128
+number_011,number,full_context,6859,6859,1,,2201,1177
+number_011,number,sliding_window,UNKNOWN,6859,0,,1024,0
+number_011,number,phoenix_no_rehydrate,UNKNOWN,6859,0,,1024,0
+number_011,number,phoenix_rehydrate_sim,6859,6859,1,1,1139,115
+number_012,number,full_context,8853,8853,1,,2258,1234
+number_012,number,sliding_window,UNKNOWN,8853,0,,1024,0
+number_012,number,phoenix_no_rehydrate,UNKNOWN,8853,0,,1024,0
+number_012,number,phoenix_rehydrate_sim,8853,8853,1,1,1136,112
+number_013,number,full_context,3303,3303,1,,2224,1200
+number_013,number,sliding_window,UNKNOWN,3303,0,,1024,0
+number_013,number,phoenix_no_rehydrate,UNKNOWN,3303,0,,1024,0
+number_013,number,phoenix_rehydrate_sim,3303,3303,1,1,1153,129
+number_014,number,full_context,4991,4991,1,,2234,1210
+number_014,number,sliding_window,UNKNOWN,4991,0,,1024,0
+number_014,number,phoenix_no_rehydrate,UNKNOWN,4991,0,,1024,0
+number_014,number,phoenix_rehydrate_sim,4991,4991,1,1,1153,129
+number_015,number,full_context,9778,9778,1,,2231,1207
+number_015,number,sliding_window,UNKNOWN,9778,0,,1024,0
+number_015,number,phoenix_no_rehydrate,UNKNOWN,9778,0,,1024,0
+number_015,number,phoenix_rehydrate_sim,9778,9778,1,1,1139,115
+number_016,number,full_context,3879,3879,1,,2268,1244
+number_016,number,sliding_window,UNKNOWN,3879,0,,1024,0
+number_016,number,phoenix_no_rehydrate,UNKNOWN,3879,0,,1024,0
+number_016,number,phoenix_rehydrate_sim,3879,3879,1,1,1130,106
+number_017,number,full_context,3413,3413,1,,2233,1209
+number_017,number,sliding_window,UNKNOWN,3413,0,,1024,0
+number_017,number,phoenix_no_rehydrate,UNKNOWN,3413,0,,1024,0
+number_017,number,phoenix_rehydrate_sim,3413,3413,1,1,1140,116
+number_018,number,full_context,1536,1536,1,,2218,1194
+number_018,number,sliding_window,UNKNOWN,1536,0,,1024,0
+number_018,number,phoenix_no_rehydrate,UNKNOWN,1536,0,,1024,0
+number_018,number,phoenix_rehydrate_sim,1536,1536,1,1,1135,111
+number_019,number,full_context,7276,7276,1,,2159,1135
+number_019,number,sliding_window,UNKNOWN,7276,0,,1024,0
+number_019,number,phoenix_no_rehydrate,UNKNOWN,7276,0,,1024,0
+number_019,number,phoenix_rehydrate_sim,7276,7276,1,1,1141,117
+date_000,date,full_context,2025-07-24,2025-07-24,1,,2215,1191
+date_000,date,sliding_window,UNKNOWN,2025-07-24,0,,1024,0
+date_000,date,phoenix_no_rehydrate,UNKNOWN,2025-07-24,0,,1024,0
+date_000,date,phoenix_rehydrate_sim,2025-07-24,2025-07-24,1,1,1132,108
+date_001,date,full_context,2026-02-22,2026-02-22,1,,2180,1156
+date_001,date,sliding_window,UNKNOWN,2026-02-22,0,,1024,0
+date_001,date,phoenix_no_rehydrate,UNKNOWN,2026-02-22,0,,1024,0
+date_001,date,phoenix_rehydrate_sim,2026-02-22,2026-02-22,1,1,1150,126
+date_002,date,full_context,2024-09-08,2024-09-08,1,,2140,1116
+date_002,date,sliding_window,UNKNOWN,2024-09-08,0,,1024,0
+date_002,date,phoenix_no_rehydrate,UNKNOWN,2024-09-08,0,,1024,0
+date_002,date,phoenix_rehydrate_sim,2024-09-08,2024-09-08,1,1,1126,102
+date_003,date,full_context,2026-11-01,2026-11-01,1,,2256,1232
+date_003,date,sliding_window,UNKNOWN,2026-11-01,0,,1024,0
+date_003,date,phoenix_no_rehydrate,UNKNOWN,2026-11-01,0,,1024,0
+date_003,date,phoenix_rehydrate_sim,2026-11-01,2026-11-01,1,1,1137,113
+date_004,date,full_context,2027-06-26,2027-06-26,1,,2189,1165
+date_004,date,sliding_window,UNKNOWN,2027-06-26,0,,1024,0
+date_004,date,phoenix_no_rehydrate,UNKNOWN,2027-06-26,0,,1024,0
+date_004,date,phoenix_rehydrate_sim,2027-06-26,2027-06-26,1,1,1134,110
+date_005,date,full_context,2027-03-09,2027-03-09,1,,2172,1148
+date_005,date,sliding_window,UNKNOWN,2027-03-09,0,,1024,0
+date_005,date,phoenix_no_rehydrate,UNKNOWN,2027-03-09,0,,1024,0
+date_005,date,phoenix_rehydrate_sim,2027-03-09,2027-03-09,1,1,1154,130
+date_006,date,full_context,2027-06-27,2027-06-27,1,,2183,1159
+date_006,date,sliding_window,UNKNOWN,2027-06-27,0,,1024,0
+date_006,date,phoenix_no_rehydrate,UNKNOWN,2027-06-27,0,,1024,0
+date_006,date,phoenix_rehydrate_sim,2027-06-27,2027-06-27,1,1,1149,125
+date_007,date,full_context,2027-10-17,2027-10-17,1,,2205,1181
+date_007,date,sliding_window,UNKNOWN,2027-10-17,0,,1024,0
+date_007,date,phoenix_no_rehydrate,UNKNOWN,2027-10-17,0,,1024,0
+date_007,date,phoenix_rehydrate_sim,2027-10-17,2027-10-17,1,1,1148,124
+date_008,date,full_context,2024-05-12,2024-05-12,1,,2170,1146
+date_008,date,sliding_window,UNKNOWN,2024-05-12,0,,1024,0
+date_008,date,phoenix_no_rehydrate,UNKNOWN,2024-05-12,0,,1024,0
+date_008,date,phoenix_rehydrate_sim,2024-05-12,2024-05-12,1,1,1155,131
+date_009,date,full_context,2027-06-15,2027-06-15,1,,2218,1194
+date_009,date,sliding_window,UNKNOWN,2027-06-15,0,,1024,0
+date_009,date,phoenix_no_rehydrate,UNKNOWN,2027-06-15,0,,1024,0
+date_009,date,phoenix_rehydrate_sim,2027-06-15,2027-06-15,1,1,1128,104
+date_010,date,full_context,2025-07-28,2025-07-28,1,,2264,1240
+date_010,date,sliding_window,UNKNOWN,2025-07-28,0,,1024,0
+date_010,date,phoenix_no_rehydrate,UNKNOWN,2025-07-28,0,,1024,0
+date_010,date,phoenix_rehydrate_sim,2025-07-28,2025-07-28,1,1,1154,130
+date_011,date,full_context,2025-03-08,2025-03-08,1,,2283,1259
+date_011,date,sliding_window,UNKNOWN,2025-03-08,0,,1024,0
+date_011,date,phoenix_no_rehydrate,UNKNOWN,2025-03-08,0,,1024,0
+date_011,date,phoenix_rehydrate_sim,2025-03-08,2025-03-08,1,1,1155,131
+date_012,date,full_context,2025-11-28,2025-11-28,1,,2215,1191
+date_012,date,sliding_window,UNKNOWN,2025-11-28,0,,1024,0
+date_012,date,phoenix_no_rehydrate,UNKNOWN,2025-11-28,0,,1024,0
+date_012,date,phoenix_rehydrate_sim,2025-11-28,2025-11-28,1,1,1142,118
+date_013,date,full_context,2024-12-07,2024-12-07,1,,2180,1156
+date_013,date,sliding_window,UNKNOWN,2024-12-07,0,,1024,0
+date_013,date,phoenix_no_rehydrate,UNKNOWN,2024-12-07,0,,1024,0
+date_013,date,phoenix_rehydrate_sim,2024-12-07,2024-12-07,1,1,1143,119
+date_014,date,full_context,2027-09-20,2027-09-20,1,,2201,1177
+date_014,date,sliding_window,UNKNOWN,2027-09-20,0,,1024,0
+date_014,date,phoenix_no_rehydrate,UNKNOWN,2027-09-20,0,,1024,0
+date_014,date,phoenix_rehydrate_sim,2027-09-20,2027-09-20,1,1,1143,119
+date_015,date,full_context,2027-04-25,2027-04-25,1,,2174,1150
+date_015,date,sliding_window,UNKNOWN,2027-04-25,0,,1024,0
+date_015,date,phoenix_no_rehydrate,UNKNOWN,2027-04-25,0,,1024,0
+date_015,date,phoenix_rehydrate_sim,2027-04-25,2027-04-25,1,1,1131,107
+date_016,date,full_context,2025-07-10,2025-07-10,1,,2197,1173
+date_016,date,sliding_window,UNKNOWN,2025-07-10,0,,1024,0
+date_016,date,phoenix_no_rehydrate,UNKNOWN,2025-07-10,0,,1024,0
+date_016,date,phoenix_rehydrate_sim,2025-07-10,2025-07-10,1,1,1142,118
+date_017,date,full_context,2024-08-19,2024-08-19,1,,2243,1219
+date_017,date,sliding_window,UNKNOWN,2024-08-19,0,,1024,0
+date_017,date,phoenix_no_rehydrate,UNKNOWN,2024-08-19,0,,1024,0
+date_017,date,phoenix_rehydrate_sim,2024-08-19,2024-08-19,1,1,1136,112
+date_018,date,full_context,2027-06-09,2027-06-09,1,,2261,1237
+date_018,date,sliding_window,UNKNOWN,2027-06-09,0,,1024,0
+date_018,date,phoenix_no_rehydrate,UNKNOWN,2027-06-09,0,,1024,0
+date_018,date,phoenix_rehydrate_sim,2027-06-09,2027-06-09,1,1,1141,117
+date_019,date,full_context,2027-08-28,2027-08-28,1,,2203,1179
+date_019,date,sliding_window,UNKNOWN,2027-08-28,0,,1024,0
+date_019,date,phoenix_no_rehydrate,UNKNOWN,2027-08-28,0,,1024,0
+date_019,date,phoenix_rehydrate_sim,2027-08-28,2027-08-28,1,1,1146,122
+entity_000,entity,full_context,Nimbus Robotics,Nimbus Robotics,1,,2267,1243
+entity_000,entity,sliding_window,UNKNOWN,Nimbus Robotics,0,,1024,0
+entity_000,entity,phoenix_no_rehydrate,UNKNOWN,Nimbus Robotics,0,,1024,0
+entity_000,entity,phoenix_rehydrate_sim,Nimbus Robotics,Nimbus Robotics,1,1,1149,125
+entity_001,entity,full_context,Vega Analytics,Vega Analytics,1,,2192,1168
+entity_001,entity,sliding_window,UNKNOWN,Vega Analytics,0,,1024,0
+entity_001,entity,phoenix_no_rehydrate,UNKNOWN,Vega Analytics,0,,1024,0
+entity_001,entity,phoenix_rehydrate_sim,Vega Analytics,Vega Analytics,1,1,1146,122
+entity_002,entity,full_context,Orion Health,Orion Health,1,,2199,1175
+entity_002,entity,sliding_window,UNKNOWN,Orion Health,0,,1024,0
+entity_002,entity,phoenix_no_rehydrate,UNKNOWN,Orion Health,0,,1024,0
+entity_002,entity,phoenix_rehydrate_sim,Orion Health,Orion Health,1,1,1139,115
+entity_003,entity,full_context,Lyra Foods,Lyra Foods,1,,2290,1266
+entity_003,entity,sliding_window,UNKNOWN,Lyra Foods,0,,1024,0
+entity_003,entity,phoenix_no_rehydrate,UNKNOWN,Lyra Foods,0,,1024,0
+entity_003,entity,phoenix_rehydrate_sim,Lyra Foods,Lyra Foods,1,1,1129,105
+entity_004,entity,full_context,Falcon Logistics,Falcon Logistics,1,,2198,1174
+entity_004,entity,sliding_window,UNKNOWN,Falcon Logistics,0,,1024,0
+entity_004,entity,phoenix_no_rehydrate,UNKNOWN,Falcon Logistics,0,,1024,0
+entity_004,entity,phoenix_rehydrate_sim,Falcon Logistics,Falcon Logistics,1,1,1153,129
+entity_005,entity,full_context,Cobalt Studios,Cobalt Studios,1,,2204,1180
+entity_005,entity,sliding_window,UNKNOWN,Cobalt Studios,0,,1024,0
+entity_005,entity,phoenix_no_rehydrate,UNKNOWN,Cobalt Studios,0,,1024,0
+entity_005,entity,phoenix_rehydrate_sim,Cobalt Studios,Cobalt Studios,1,1,1135,111
+entity_006,entity,full_context,Aster Energy,Aster Energy,1,,2203,1179
+entity_006,entity,sliding_window,UNKNOWN,Aster Energy,0,,1024,0
+entity_006,entity,phoenix_no_rehydrate,UNKNOWN,Aster Energy,0,,1024,0
+entity_006,entity,phoenix_rehydrate_sim,Aster Energy,Aster Energy,1,1,1155,131
+entity_007,entity,full_context,Pine River Bank,Pine River Bank,1,,2207,1183
+entity_007,entity,sliding_window,UNKNOWN,Pine River Bank,0,,1024,0
+entity_007,entity,phoenix_no_rehydrate,UNKNOWN,Pine River Bank,0,,1024,0
+entity_007,entity,phoenix_rehydrate_sim,Pine River Bank,Pine River Bank,1,1,1131,107
+entity_008,entity,full_context,Nimbus Robotics,Nimbus Robotics,1,,2206,1182
+entity_008,entity,sliding_window,UNKNOWN,Nimbus Robotics,0,,1024,0
+entity_008,entity,phoenix_no_rehydrate,UNKNOWN,Nimbus Robotics,0,,1024,0
+entity_008,entity,phoenix_rehydrate_sim,Nimbus Robotics,Nimbus Robotics,1,1,1127,103
+entity_009,entity,full_context,Vega Analytics,Vega Analytics,1,,2237,1213
+entity_009,entity,sliding_window,UNKNOWN,Vega Analytics,0,,1024,0
+entity_009,entity,phoenix_no_rehydrate,UNKNOWN,Vega Analytics,0,,1024,0
+entity_009,entity,phoenix_rehydrate_sim,Vega Analytics,Vega Analytics,1,1,1145,121
+entity_010,entity,full_context,Orion Health,Orion Health,1,,2294,1270
+entity_010,entity,sliding_window,UNKNOWN,Orion Health,0,,1024,0
+entity_010,entity,phoenix_no_rehydrate,UNKNOWN,Orion Health,0,,1024,0
+entity_010,entity,phoenix_rehydrate_sim,Orion Health,Orion Health,1,1,1126,102
+entity_011,entity,full_context,Lyra Foods,Lyra Foods,1,,2246,1222
+entity_011,entity,sliding_window,UNKNOWN,Lyra Foods,0,,1024,0
+entity_011,entity,phoenix_no_rehydrate,UNKNOWN,Lyra Foods,0,,1024,0
+entity_011,entity,phoenix_rehydrate_sim,Lyra Foods,Lyra Foods,1,1,1137,113
+entity_012,entity,full_context,Falcon Logistics,Falcon Logistics,1,,2233,1209
+entity_012,entity,sliding_window,UNKNOWN,Falcon Logistics,0,,1024,0
+entity_012,entity,phoenix_no_rehydrate,UNKNOWN,Falcon Logistics,0,,1024,0
+entity_012,entity,phoenix_rehydrate_sim,Falcon Logistics,Falcon Logistics,1,1,1153,129
+entity_013,entity,full_context,Cobalt Studios,Cobalt Studios,1,,2170,1146
+entity_013,entity,sliding_window,UNKNOWN,Cobalt Studios,0,,1024,0
+entity_013,entity,phoenix_no_rehydrate,UNKNOWN,Cobalt Studios,0,,1024,0
+entity_013,entity,phoenix_rehydrate_sim,Cobalt Studios,Cobalt Studios,1,1,1125,101
+entity_014,entity,full_context,Aster Energy,Aster Energy,1,,2130,1106
+entity_014,entity,sliding_window,UNKNOWN,Aster Energy,0,,1024,0
+entity_014,entity,phoenix_no_rehydrate,UNKNOWN,Aster Energy,0,,1024,0
+entity_014,entity,phoenix_rehydrate_sim,Aster Energy,Aster Energy,1,1,1140,116
+entity_015,entity,full_context,Pine River Bank,Pine River Bank,1,,2161,1137
+entity_015,entity,sliding_window,UNKNOWN,Pine River Bank,0,,1024,0
+entity_015,entity,phoenix_no_rehydrate,UNKNOWN,Pine River Bank,0,,1024,0
+entity_015,entity,phoenix_rehydrate_sim,Pine River Bank,Pine River Bank,1,1,1130,106
+entity_016,entity,full_context,Nimbus Robotics,Nimbus Robotics,1,,2203,1179
+entity_016,entity,sliding_window,UNKNOWN,Nimbus Robotics,0,,1024,0
+entity_016,entity,phoenix_no_rehydrate,UNKNOWN,Nimbus Robotics,0,,1024,0
+entity_016,entity,phoenix_rehydrate_sim,Nimbus Robotics,Nimbus Robotics,1,1,1135,111
+entity_017,entity,full_context,Vega Analytics,Vega Analytics,1,,2209,1185
+entity_017,entity,sliding_window,UNKNOWN,Vega Analytics,0,,1024,0
+entity_017,entity,phoenix_no_rehydrate,UNKNOWN,Vega Analytics,0,,1024,0
+entity_017,entity,phoenix_rehydrate_sim,Vega Analytics,Vega Analytics,1,1,1131,107
+entity_018,entity,full_context,Orion Health,Orion Health,1,,2317,1293
+entity_018,entity,sliding_window,UNKNOWN,Orion Health,0,,1024,0
+entity_018,entity,phoenix_no_rehydrate,UNKNOWN,Orion Health,0,,1024,0
+entity_018,entity,phoenix_rehydrate_sim,Orion Health,Orion Health,1,1,1140,116
+entity_019,entity,full_context,Lyra Foods,Lyra Foods,1,,2202,1178
+entity_019,entity,sliding_window,UNKNOWN,Lyra Foods,0,,1024,0
+entity_019,entity,phoenix_no_rehydrate,UNKNOWN,Lyra Foods,0,,1024,0
+entity_019,entity,phoenix_rehydrate_sim,Lyra Foods,Lyra Foods,1,1,1145,121
+code_symbol_000,code_symbol,full_context,compute_delta_score,compute_delta_score,1,,2206,1182
+code_symbol_000,code_symbol,sliding_window,UNKNOWN,compute_delta_score,0,,1024,0
+code_symbol_000,code_symbol,phoenix_no_rehydrate,UNKNOWN,compute_delta_score,0,,1024,0
+code_symbol_000,code_symbol,phoenix_rehydrate_sim,compute_delta_score,compute_delta_score,1,1,1136,112
+code_symbol_001,code_symbol,full_context,parse_anchor_tokens,parse_anchor_tokens,1,,2116,1092
+code_symbol_001,code_symbol,sliding_window,UNKNOWN,parse_anchor_tokens,0,,1024,0
+code_symbol_001,code_symbol,phoenix_no_rehydrate,UNKNOWN,parse_anchor_tokens,0,,1024,0
+code_symbol_001,code_symbol,phoenix_rehydrate_sim,parse_anchor_tokens,parse_anchor_tokens,1,1,1127,103
+code_symbol_002,code_symbol,full_context,rehydrate_context,rehydrate_context,1,,2175,1151
+code_symbol_002,code_symbol,sliding_window,UNKNOWN,rehydrate_context,0,,1024,0
+code_symbol_002,code_symbol,phoenix_no_rehydrate,UNKNOWN,rehydrate_context,0,,1024,0
+code_symbol_002,code_symbol,phoenix_rehydrate_sim,rehydrate_context,rehydrate_context,1,1,1150,126
+code_symbol_003,code_symbol,full_context,build_cold_index,build_cold_index,1,,2226,1202
+code_symbol_003,code_symbol,sliding_window,UNKNOWN,build_cold_index,0,,1024,0
+code_symbol_003,code_symbol,phoenix_no_rehydrate,UNKNOWN,build_cold_index,0,,1024,0
+code_symbol_003,code_symbol,phoenix_rehydrate_sim,build_cold_index,build_cold_index,1,1,1134,110
+code_symbol_004,code_symbol,full_context,merge_window_tail,merge_window_tail,1,,2271,1247
+code_symbol_004,code_symbol,sliding_window,UNKNOWN,merge_window_tail,0,,1024,0
+code_symbol_004,code_symbol,phoenix_no_rehydrate,UNKNOWN,merge_window_tail,0,,1024,0
+code_symbol_004,code_symbol,phoenix_rehydrate_sim,merge_window_tail,merge_window_tail,1,1,1140,116
+code_symbol_005,code_symbol,full_context,resolve_recall_query,resolve_recall_query,1,,2206,1182
+code_symbol_005,code_symbol,sliding_window,UNKNOWN,resolve_recall_query,0,,1024,0
+code_symbol_005,code_symbol,phoenix_no_rehydrate,UNKNOWN,resolve_recall_query,0,,1024,0
+code_symbol_005,code_symbol,phoenix_rehydrate_sim,resolve_recall_query,resolve_recall_query,1,1,1134,110
+code_symbol_006,code_symbol,full_context,compute_delta_score,compute_delta_score,1,,2286,1262
+code_symbol_006,code_symbol,sliding_window,UNKNOWN,compute_delta_score,0,,1024,0
+code_symbol_006,code_symbol,phoenix_no_rehydrate,UNKNOWN,compute_delta_score,0,,1024,0
+code_symbol_006,code_symbol,phoenix_rehydrate_sim,compute_delta_score,compute_delta_score,1,1,1152,128
+code_symbol_007,code_symbol,full_context,parse_anchor_tokens,parse_anchor_tokens,1,,2212,1188
+code_symbol_007,code_symbol,sliding_window,UNKNOWN,parse_anchor_tokens,0,,1024,0
+code_symbol_007,code_symbol,phoenix_no_rehydrate,UNKNOWN,parse_anchor_tokens,0,,1024,0
+code_symbol_007,code_symbol,phoenix_rehydrate_sim,parse_anchor_tokens,parse_anchor_tokens,1,1,1154,130
+code_symbol_008,code_symbol,full_context,rehydrate_context,rehydrate_context,1,,2149,1125
+code_symbol_008,code_symbol,sliding_window,UNKNOWN,rehydrate_context,0,,1024,0
+code_symbol_008,code_symbol,phoenix_no_rehydrate,UNKNOWN,rehydrate_context,0,,1024,0
+code_symbol_008,code_symbol,phoenix_rehydrate_sim,rehydrate_context,rehydrate_context,1,1,1127,103
+code_symbol_009,code_symbol,full_context,build_cold_index,build_cold_index,1,,2242,1218
+code_symbol_009,code_symbol,sliding_window,UNKNOWN,build_cold_index,0,,1024,0
+code_symbol_009,code_symbol,phoenix_no_rehydrate,UNKNOWN,build_cold_index,0,,1024,0
+code_symbol_009,code_symbol,phoenix_rehydrate_sim,build_cold_index,build_cold_index,1,1,1129,105
+code_symbol_010,code_symbol,full_context,merge_window_tail,merge_window_tail,1,,2275,1251
+code_symbol_010,code_symbol,sliding_window,UNKNOWN,merge_window_tail,0,,1024,0
+code_symbol_010,code_symbol,phoenix_no_rehydrate,UNKNOWN,merge_window_tail,0,,1024,0
+code_symbol_010,code_symbol,phoenix_rehydrate_sim,merge_window_tail,merge_window_tail,1,1,1150,126
+code_symbol_011,code_symbol,full_context,resolve_recall_query,resolve_recall_query,1,,2201,1177
+code_symbol_011,code_symbol,sliding_window,UNKNOWN,resolve_recall_query,0,,1024,0
+code_symbol_011,code_symbol,phoenix_no_rehydrate,UNKNOWN,resolve_recall_query,0,,1024,0
+code_symbol_011,code_symbol,phoenix_rehydrate_sim,resolve_recall_query,resolve_recall_query,1,1,1150,126
+code_symbol_012,code_symbol,full_context,compute_delta_score,compute_delta_score,1,,2242,1218
+code_symbol_012,code_symbol,sliding_window,UNKNOWN,compute_delta_score,0,,1024,0
+code_symbol_012,code_symbol,phoenix_no_rehydrate,UNKNOWN,compute_delta_score,0,,1024,0
+code_symbol_012,code_symbol,phoenix_rehydrate_sim,compute_delta_score,compute_delta_score,1,1,1152,128
+code_symbol_013,code_symbol,full_context,parse_anchor_tokens,parse_anchor_tokens,1,,2220,1196
+code_symbol_013,code_symbol,sliding_window,UNKNOWN,parse_anchor_tokens,0,,1024,0
+code_symbol_013,code_symbol,phoenix_no_rehydrate,UNKNOWN,parse_anchor_tokens,0,,1024,0
+code_symbol_013,code_symbol,phoenix_rehydrate_sim,parse_anchor_tokens,parse_anchor_tokens,1,1,1127,103
+code_symbol_014,code_symbol,full_context,rehydrate_context,rehydrate_context,1,,2137,1113
+code_symbol_014,code_symbol,sliding_window,UNKNOWN,rehydrate_context,0,,1024,0
+code_symbol_014,code_symbol,phoenix_no_rehydrate,UNKNOWN,rehydrate_context,0,,1024,0
+code_symbol_014,code_symbol,phoenix_rehydrate_sim,rehydrate_context,rehydrate_context,1,1,1132,108
+code_symbol_015,code_symbol,full_context,build_cold_index,build_cold_index,1,,2305,1281
+code_symbol_015,code_symbol,sliding_window,UNKNOWN,build_cold_index,0,,1024,0
+code_symbol_015,code_symbol,phoenix_no_rehydrate,UNKNOWN,build_cold_index,0,,1024,0
+code_symbol_015,code_symbol,phoenix_rehydrate_sim,build_cold_index,build_cold_index,1,1,1129,105
+code_symbol_016,code_symbol,full_context,merge_window_tail,merge_window_tail,1,,2232,1208
+code_symbol_016,code_symbol,sliding_window,UNKNOWN,merge_window_tail,0,,1024,0
+code_symbol_016,code_symbol,phoenix_no_rehydrate,UNKNOWN,merge_window_tail,0,,1024,0
+code_symbol_016,code_symbol,phoenix_rehydrate_sim,merge_window_tail,merge_window_tail,1,1,1152,128
+code_symbol_017,code_symbol,full_context,resolve_recall_query,resolve_recall_query,1,,2138,1114
+code_symbol_017,code_symbol,sliding_window,UNKNOWN,resolve_recall_query,0,,1024,0
+code_symbol_017,code_symbol,phoenix_no_rehydrate,UNKNOWN,resolve_recall_query,0,,1024,0
+code_symbol_017,code_symbol,phoenix_rehydrate_sim,resolve_recall_query,resolve_recall_query,1,1,1130,106
+code_symbol_018,code_symbol,full_context,compute_delta_score,compute_delta_score,1,,2154,1130
+code_symbol_018,code_symbol,sliding_window,UNKNOWN,compute_delta_score,0,,1024,0
+code_symbol_018,code_symbol,phoenix_no_rehydrate,UNKNOWN,compute_delta_score,0,,1024,0
+code_symbol_018,code_symbol,phoenix_rehydrate_sim,compute_delta_score,compute_delta_score,1,1,1148,124
+code_symbol_019,code_symbol,full_context,parse_anchor_tokens,parse_anchor_tokens,1,,2228,1204
+code_symbol_019,code_symbol,sliding_window,UNKNOWN,parse_anchor_tokens,0,,1024,0
+code_symbol_019,code_symbol,phoenix_no_rehydrate,UNKNOWN,parse_anchor_tokens,0,,1024,0
+code_symbol_019,code_symbol,phoenix_rehydrate_sim,parse_anchor_tokens,parse_anchor_tokens,1,1,1149,125
+preference_000,preference,full_context,oat milk,oat milk,1,,2240,1216
+preference_000,preference,sliding_window,UNKNOWN,oat milk,0,,1024,0
+preference_000,preference,phoenix_no_rehydrate,UNKNOWN,oat milk,0,,1024,0
+preference_000,preference,phoenix_rehydrate_sim,oat milk,oat milk,1,1,1148,124
+preference_001,preference,full_context,no sugar,no sugar,1,,2283,1259
+preference_001,preference,sliding_window,UNKNOWN,no sugar,0,,1024,0
+preference_001,preference,phoenix_no_rehydrate,UNKNOWN,no sugar,0,,1024,0
+preference_001,preference,phoenix_rehydrate_sim,no sugar,no sugar,1,1,1139,115
+preference_002,preference,full_context,extra hot,extra hot,1,,2216,1192
+preference_002,preference,sliding_window,UNKNOWN,extra hot,0,,1024,0
+preference_002,preference,phoenix_no_rehydrate,UNKNOWN,extra hot,0,,1024,0
+preference_002,preference,phoenix_rehydrate_sim,extra hot,extra hot,1,1,1145,121
+preference_003,preference,full_context,decaf only,decaf only,1,,2216,1192
+preference_003,preference,sliding_window,UNKNOWN,decaf only,0,,1024,0
+preference_003,preference,phoenix_no_rehydrate,UNKNOWN,decaf only,0,,1024,0
+preference_003,preference,phoenix_rehydrate_sim,decaf only,decaf only,1,1,1134,110
+preference_004,preference,full_context,iced with lemon,iced with lemon,1,,2227,1203
+preference_004,preference,sliding_window,UNKNOWN,iced with lemon,0,,1024,0
+preference_004,preference,phoenix_no_rehydrate,UNKNOWN,iced with lemon,0,,1024,0
+preference_004,preference,phoenix_rehydrate_sim,iced with lemon,iced with lemon,1,1,1146,122
+preference_005,preference,full_context,soy milk,soy milk,1,,2215,1191
+preference_005,preference,sliding_window,UNKNOWN,soy milk,0,,1024,0
+preference_005,preference,phoenix_no_rehydrate,UNKNOWN,soy milk,0,,1024,0
+preference_005,preference,phoenix_rehydrate_sim,soy milk,soy milk,1,1,1140,116
+preference_006,preference,full_context,double espresso,double espresso,1,,2147,1123
+preference_006,preference,sliding_window,UNKNOWN,double espresso,0,,1024,0
+preference_006,preference,phoenix_no_rehydrate,UNKNOWN,double espresso,0,,1024,0
+preference_006,preference,phoenix_rehydrate_sim,double espresso,double espresso,1,1,1130,106
+preference_007,preference,full_context,no foam,no foam,1,,2157,1133
+preference_007,preference,sliding_window,UNKNOWN,no foam,0,,1024,0
+preference_007,preference,phoenix_no_rehydrate,UNKNOWN,no foam,0,,1024,0
+preference_007,preference,phoenix_rehydrate_sim,no foam,no foam,1,1,1153,129
+preference_008,preference,full_context,oat milk,oat milk,1,,2195,1171
+preference_008,preference,sliding_window,UNKNOWN,oat milk,0,,1024,0
+preference_008,preference,phoenix_no_rehydrate,UNKNOWN,oat milk,0,,1024,0
+preference_008,preference,phoenix_rehydrate_sim,oat milk,oat milk,1,1,1126,102
+preference_009,preference,full_context,no sugar,no sugar,1,,2212,1188
+preference_009,preference,sliding_window,UNKNOWN,no sugar,0,,1024,0
+preference_009,preference,phoenix_no_rehydrate,UNKNOWN,no sugar,0,,1024,0
+preference_009,preference,phoenix_rehydrate_sim,no sugar,no sugar,1,1,1142,118
+preference_010,preference,full_context,extra hot,extra hot,1,,2112,1088
+preference_010,preference,sliding_window,UNKNOWN,extra hot,0,,1024,0
+preference_010,preference,phoenix_no_rehydrate,UNKNOWN,extra hot,0,,1024,0
+preference_010,preference,phoenix_rehydrate_sim,extra hot,extra hot,1,1,1141,117
+preference_011,preference,full_context,decaf only,decaf only,1,,2198,1174
+preference_011,preference,sliding_window,UNKNOWN,decaf only,0,,1024,0
+preference_011,preference,phoenix_no_rehydrate,UNKNOWN,decaf only,0,,1024,0
+preference_011,preference,phoenix_rehydrate_sim,decaf only,decaf only,1,1,1150,126
+preference_012,preference,full_context,iced with lemon,iced with lemon,1,,2260,1236
+preference_012,preference,sliding_window,UNKNOWN,iced with lemon,0,,1024,0
+preference_012,preference,phoenix_no_rehydrate,UNKNOWN,iced with lemon,0,,1024,0
+preference_012,preference,phoenix_rehydrate_sim,iced with lemon,iced with lemon,1,1,1133,109
+preference_013,preference,full_context,soy milk,soy milk,1,,2156,1132
+preference_013,preference,sliding_window,UNKNOWN,soy milk,0,,1024,0
+preference_013,preference,phoenix_no_rehydrate,UNKNOWN,soy milk,0,,1024,0
+preference_013,preference,phoenix_rehydrate_sim,soy milk,soy milk,1,1,1150,126
+preference_014,preference,full_context,double espresso,double espresso,1,,2267,1243
+preference_014,preference,sliding_window,UNKNOWN,double espresso,0,,1024,0
+preference_014,preference,phoenix_no_rehydrate,UNKNOWN,double espresso,0,,1024,0
+preference_014,preference,phoenix_rehydrate_sim,double espresso,double espresso,1,1,1153,129
+preference_015,preference,full_context,no foam,no foam,1,,2247,1223
+preference_015,preference,sliding_window,UNKNOWN,no foam,0,,1024,0
+preference_015,preference,phoenix_no_rehydrate,UNKNOWN,no foam,0,,1024,0
+preference_015,preference,phoenix_rehydrate_sim,no foam,no foam,1,1,1151,127
+preference_016,preference,full_context,oat milk,oat milk,1,,2152,1128
+preference_016,preference,sliding_window,UNKNOWN,oat milk,0,,1024,0
+preference_016,preference,phoenix_no_rehydrate,UNKNOWN,oat milk,0,,1024,0
+preference_016,preference,phoenix_rehydrate_sim,oat milk,oat milk,1,1,1136,112
+preference_017,preference,full_context,no sugar,no sugar,1,,2211,1187
+preference_017,preference,sliding_window,UNKNOWN,no sugar,0,,1024,0
+preference_017,preference,phoenix_no_rehydrate,UNKNOWN,no sugar,0,,1024,0
+preference_017,preference,phoenix_rehydrate_sim,no sugar,no sugar,1,1,1130,106
+preference_018,preference,full_context,extra hot,extra hot,1,,2128,1104
+preference_018,preference,sliding_window,UNKNOWN,extra hot,0,,1024,0
+preference_018,preference,phoenix_no_rehydrate,UNKNOWN,extra hot,0,,1024,0
+preference_018,preference,phoenix_rehydrate_sim,extra hot,extra hot,1,1,1143,119
+preference_019,preference,full_context,decaf only,decaf only,1,,2197,1173
+preference_019,preference,sliding_window,UNKNOWN,decaf only,0,,1024,0
+preference_019,preference,phoenix_no_rehydrate,UNKNOWN,decaf only,0,,1024,0
+preference_019,preference,phoenix_rehydrate_sim,decaf only,decaf only,1,1,1145,121

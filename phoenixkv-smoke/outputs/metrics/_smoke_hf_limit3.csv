@@ -1,0 +1,5 @@
+method,n,exact_match_rate,retrieval_hit_rate,avg_prompt_tokens_approx,avg_extra_tokens
+full_context,3,1.0,,137.3,0.0
+sliding_window,3,1.0,,137.3,0.0
+phoenix_no_rehydrate,3,1.0,,137.3,0.0
+phoenix_rehydrate_sim,3,1.0,1.0,172.0,34.7

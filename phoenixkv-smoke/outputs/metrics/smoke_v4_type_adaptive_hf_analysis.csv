@@ -1,0 +1,37 @@
+=== by method (top_k=5) ===
+method,n,exact_match_rate,retrieval_hit_rate,confusion_rate
+full_context,500,0.97,,0.008
+phoenix_no_rehydrate,500,0.0,,0.75
+phoenix_rehydrate_sim,500,0.852,0.972,0.054
+phoenix_rehydrate_structured,500,0.912,1.0,0.006
+phoenix_rehydrate_type_adaptive,500,0.998,1.0,0.002
+sliding_window,500,0.0,,0.75
+
+=== by method × anchor_type ===
+method,anchor_type,n,exact_match_rate,confusion_rate
+phoenix_rehydrate_sim,code_symbol,100,0.73,0.09
+phoenix_rehydrate_sim,date,100,0.86,0.02
+phoenix_rehydrate_sim,entity,100,0.98,0.02
+phoenix_rehydrate_sim,number,100,0.73,0.13
+phoenix_rehydrate_sim,preference,100,0.96,0.01
+phoenix_rehydrate_structured,code_symbol,100,0.85,0.03
+phoenix_rehydrate_structured,date,100,1.0,0.0
+phoenix_rehydrate_structured,entity,100,1.0,0.0
+phoenix_rehydrate_structured,number,100,1.0,0.0
+phoenix_rehydrate_structured,preference,100,0.71,0.0
+phoenix_rehydrate_type_adaptive,code_symbol,100,0.99,0.01
+phoenix_rehydrate_type_adaptive,date,100,1.0,0.0
+phoenix_rehydrate_type_adaptive,entity,100,1.0,0.0
+phoenix_rehydrate_type_adaptive,number,100,1.0,0.0
+phoenix_rehydrate_type_adaptive,preference,100,1.0,0.0
+
+=== error_type distribution ===
+method,error_type,count,pct
+phoenix_rehydrate_sim,model_refusal_or_uncertain,31,0.4189
+phoenix_rehydrate_sim,hard_negative_confusion,13,0.1757
+phoenix_rehydrate_sim,format_mismatch,13,0.1757
+phoenix_rehydrate_sim,target_not_retrieved,14,0.1892
+phoenix_rehydrate_sim,other,3,0.0405
+phoenix_rehydrate_structured,other,41,0.9318
+phoenix_rehydrate_structured,hard_negative_confusion,3,0.0682
+phoenix_rehydrate_type_adaptive,other,1,1.0

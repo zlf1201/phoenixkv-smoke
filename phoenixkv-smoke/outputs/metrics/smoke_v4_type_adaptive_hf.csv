@@ -1,0 +1,7 @@
+method,n,exact_match_rate,retrieval_hit_rate,retrieval_precision,wrong_retrieval_rate,target_retrieved_rate,avg_target_rank,avg_hard_neg_retrieved,prediction_contains_target_rate,prediction_contains_hard_negative_rate,confusion_rate,avg_prompt_tokens_approx,avg_extra_tokens,window_tokens,top_k
+full_context,500,0.97,,,,,,,0.97,0.176,0.008,2257.6,1233.6,,
+phoenix_no_rehydrate,500,0.0,,,,,,,0.0,0.75,0.75,1024.0,0.0,,
+phoenix_rehydrate_sim,500,0.852,0.972,0.1944,1.0,0.972,1.5802,2.246,0.852,0.318,0.054,1115.7,91.7,,
+phoenix_rehydrate_structured,500,0.912,1.0,0.2,1.0,1.0,1.434,2.638,0.912,0.006,0.006,1208.4,184.4,,
+phoenix_rehydrate_type_adaptive,500,0.998,1.0,0.2,1.0,1.0,1.434,2.638,0.998,0.002,0.002,1206.5,182.5,,
+sliding_window,500,0.0,,,,,,,0.0,0.75,0.75,1024.0,0.0,,

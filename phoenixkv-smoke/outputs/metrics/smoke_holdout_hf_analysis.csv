@@ -1,0 +1,27 @@
+=== overall (holdout) ===
+method,n,exact_match_rate,retrieval_hit_rate,confusion_rate,avg_extra_tokens
+full_context,500,0.62,,0.132,1227.3
+sliding_window,500,0.0,,0.482,0.0
+phoenix_no_rehydrate,500,0.0,,0.482,0.0
+phoenix_rehydrate_sim,500,0.416,0.964,0.328,97.7
+phoenix_rehydrate_structured,500,0.582,0.968,0.302,198.2
+phoenix_rehydrate_type_adaptive,500,0.622,0.968,0.314,205.1
+
+=== by anchor_type EM (holdout) ===
+method,code_symbol,date,entity,number,preference
+phoenix_rehydrate_sim,0.34,0.54,0.53,0.26,0.41
+phoenix_rehydrate_structured,0.57,0.66,0.53,0.74,0.41
+phoenix_rehydrate_type_adaptive,0.77,0.66,0.53,0.74,0.41
+
+=== error_type distribution (holdout) ===
+method,error_type,count
+phoenix_rehydrate_sim,model_refusal_or_uncertain,145
+phoenix_rehydrate_sim,other,136
+phoenix_rehydrate_sim,multiple_answer_output,10
+phoenix_rehydrate_sim,format_mismatch,1
+phoenix_rehydrate_structured,other,196
+phoenix_rehydrate_structured,model_refusal_or_uncertain,6
+phoenix_rehydrate_structured,multiple_answer_output,7
+phoenix_rehydrate_type_adaptive,other,172
+phoenix_rehydrate_type_adaptive,model_refusal_or_uncertain,10
+phoenix_rehydrate_type_adaptive,multiple_answer_output,7

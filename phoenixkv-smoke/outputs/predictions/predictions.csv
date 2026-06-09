@@ -1,0 +1,81 @@
+sample_id,topic,method,question,gold,prediction,exact_match
+sample_000,access code,full_context,What is the access code mentioned earlier?,2824,2824,1
+sample_000,access code,sliding_window,What is the access code mentioned earlier?,2824,UNKNOWN,0
+sample_000,access code,phoenix_no_rehydrate,What is the access code mentioned earlier?,2824,UNKNOWN,0
+sample_000,access code,phoenix_rehydrate_sim,What is the access code mentioned earlier?,2824,2824,1
+sample_001,meeting room,full_context,Which meeting room was mentioned earlier?,Room-569,Room-569,1
+sample_001,meeting room,sliding_window,Which meeting room was mentioned earlier?,Room-569,UNKNOWN,0
+sample_001,meeting room,phoenix_no_rehydrate,Which meeting room was mentioned earlier?,Room-569,UNKNOWN,0
+sample_001,meeting room,phoenix_rehydrate_sim,Which meeting room was mentioned earlier?,Room-569,Room-569,1
+sample_002,project name,full_context,What was the project name mentioned earlier?,Proj-Vega,Proj-Vega,1
+sample_002,project name,sliding_window,What was the project name mentioned earlier?,Proj-Vega,UNKNOWN,0
+sample_002,project name,phoenix_no_rehydrate,What was the project name mentioned earlier?,Proj-Vega,UNKNOWN,0
+sample_002,project name,phoenix_rehydrate_sim,What was the project name mentioned earlier?,Proj-Vega,Proj-Vega,1
+sample_003,server port,full_context,What server port was mentioned earlier?,4920,4920,1
+sample_003,server port,sliding_window,What server port was mentioned earlier?,4920,UNKNOWN,0
+sample_003,server port,phoenix_no_rehydrate,What server port was mentioned earlier?,4920,UNKNOWN,0
+sample_003,server port,phoenix_rehydrate_sim,What server port was mentioned earlier?,4920,4920,1
+sample_004,access code,full_context,What is the access code mentioned earlier?,9408,9408,1
+sample_004,access code,sliding_window,What is the access code mentioned earlier?,9408,UNKNOWN,0
+sample_004,access code,phoenix_no_rehydrate,What is the access code mentioned earlier?,9408,UNKNOWN,0
+sample_004,access code,phoenix_rehydrate_sim,What is the access code mentioned earlier?,9408,9408,1
+sample_005,meeting room,full_context,Which meeting room was mentioned earlier?,Room-779,Room-779,1
+sample_005,meeting room,sliding_window,Which meeting room was mentioned earlier?,Room-779,UNKNOWN,0
+sample_005,meeting room,phoenix_no_rehydrate,Which meeting room was mentioned earlier?,Room-779,UNKNOWN,0
+sample_005,meeting room,phoenix_rehydrate_sim,Which meeting room was mentioned earlier?,Room-779,Room-779,1
+sample_006,project name,full_context,What was the project name mentioned earlier?,Proj-Falcon,Proj-Falcon,1
+sample_006,project name,sliding_window,What was the project name mentioned earlier?,Proj-Falcon,UNKNOWN,0
+sample_006,project name,phoenix_no_rehydrate,What was the project name mentioned earlier?,Proj-Falcon,UNKNOWN,0
+sample_006,project name,phoenix_rehydrate_sim,What was the project name mentioned earlier?,Proj-Falcon,Proj-Falcon,1
+sample_007,server port,full_context,What server port was mentioned earlier?,1831,1831,1
+sample_007,server port,sliding_window,What server port was mentioned earlier?,1831,UNKNOWN,0
+sample_007,server port,phoenix_no_rehydrate,What server port was mentioned earlier?,1831,UNKNOWN,0
+sample_007,server port,phoenix_rehydrate_sim,What server port was mentioned earlier?,1831,1831,1
+sample_008,access code,full_context,What is the access code mentioned earlier?,6053,6053,1
+sample_008,access code,sliding_window,What is the access code mentioned earlier?,6053,UNKNOWN,0
+sample_008,access code,phoenix_no_rehydrate,What is the access code mentioned earlier?,6053,UNKNOWN,0
+sample_008,access code,phoenix_rehydrate_sim,What is the access code mentioned earlier?,6053,6053,1
+sample_009,meeting room,full_context,Which meeting room was mentioned earlier?,Room-773,Room-773,1
+sample_009,meeting room,sliding_window,Which meeting room was mentioned earlier?,Room-773,UNKNOWN,0
+sample_009,meeting room,phoenix_no_rehydrate,Which meeting room was mentioned earlier?,Room-773,UNKNOWN,0
+sample_009,meeting room,phoenix_rehydrate_sim,Which meeting room was mentioned earlier?,Room-773,Room-773,1
+sample_010,project name,full_context,What was the project name mentioned earlier?,Proj-Falcon,Proj-Falcon,1
+sample_010,project name,sliding_window,What was the project name mentioned earlier?,Proj-Falcon,UNKNOWN,0
+sample_010,project name,phoenix_no_rehydrate,What was the project name mentioned earlier?,Proj-Falcon,UNKNOWN,0
+sample_010,project name,phoenix_rehydrate_sim,What was the project name mentioned earlier?,Proj-Falcon,Proj-Falcon,1
+sample_011,server port,full_context,What server port was mentioned earlier?,2228,2228,1
+sample_011,server port,sliding_window,What server port was mentioned earlier?,2228,UNKNOWN,0
+sample_011,server port,phoenix_no_rehydrate,What server port was mentioned earlier?,2228,UNKNOWN,0
+sample_011,server port,phoenix_rehydrate_sim,What server port was mentioned earlier?,2228,2228,1
+sample_012,access code,full_context,What is the access code mentioned earlier?,1699,1699,1
+sample_012,access code,sliding_window,What is the access code mentioned earlier?,1699,UNKNOWN,0
+sample_012,access code,phoenix_no_rehydrate,What is the access code mentioned earlier?,1699,UNKNOWN,0
+sample_012,access code,phoenix_rehydrate_sim,What is the access code mentioned earlier?,1699,1699,1
+sample_013,meeting room,full_context,Which meeting room was mentioned earlier?,Room-329,Room-329,1
+sample_013,meeting room,sliding_window,Which meeting room was mentioned earlier?,Room-329,UNKNOWN,0
+sample_013,meeting room,phoenix_no_rehydrate,Which meeting room was mentioned earlier?,Room-329,UNKNOWN,0
+sample_013,meeting room,phoenix_rehydrate_sim,Which meeting room was mentioned earlier?,Room-329,Room-329,1
+sample_014,project name,full_context,What was the project name mentioned earlier?,Proj-Vega,Proj-Vega,1
+sample_014,project name,sliding_window,What was the project name mentioned earlier?,Proj-Vega,UNKNOWN,0
+sample_014,project name,phoenix_no_rehydrate,What was the project name mentioned earlier?,Proj-Vega,UNKNOWN,0
+sample_014,project name,phoenix_rehydrate_sim,What was the project name mentioned earlier?,Proj-Vega,Proj-Vega,1
+sample_015,server port,full_context,What server port was mentioned earlier?,8310,8310,1
+sample_015,server port,sliding_window,What server port was mentioned earlier?,8310,UNKNOWN,0
+sample_015,server port,phoenix_no_rehydrate,What server port was mentioned earlier?,8310,UNKNOWN,0
+sample_015,server port,phoenix_rehydrate_sim,What server port was mentioned earlier?,8310,8310,1
+sample_016,access code,full_context,What is the access code mentioned earlier?,1448,1448,1
+sample_016,access code,sliding_window,What is the access code mentioned earlier?,1448,UNKNOWN,0
+sample_016,access code,phoenix_no_rehydrate,What is the access code mentioned earlier?,1448,UNKNOWN,0
+sample_016,access code,phoenix_rehydrate_sim,What is the access code mentioned earlier?,1448,1448,1
+sample_017,meeting room,full_context,Which meeting room was mentioned earlier?,Room-817,Room-817,1
+sample_017,meeting room,sliding_window,Which meeting room was mentioned earlier?,Room-817,UNKNOWN,0
+sample_017,meeting room,phoenix_no_rehydrate,Which meeting room was mentioned earlier?,Room-817,UNKNOWN,0
+sample_017,meeting room,phoenix_rehydrate_sim,Which meeting room was mentioned earlier?,Room-817,Room-817,1
+sample_018,project name,full_context,What was the project name mentioned earlier?,Proj-Falcon,Proj-Falcon,1
+sample_018,project name,sliding_window,What was the project name mentioned earlier?,Proj-Falcon,UNKNOWN,0
+sample_018,project name,phoenix_no_rehydrate,What was the project name mentioned earlier?,Proj-Falcon,UNKNOWN,0
+sample_018,project name,phoenix_rehydrate_sim,What was the project name mentioned earlier?,Proj-Falcon,Proj-Falcon,1
+sample_019,server port,full_context,What server port was mentioned earlier?,3930,3930,1
+sample_019,server port,sliding_window,What server port was mentioned earlier?,3930,UNKNOWN,0
+sample_019,server port,phoenix_no_rehydrate,What server port was mentioned earlier?,3930,UNKNOWN,0
+sample_019,server port,phoenix_rehydrate_sim,What server port was mentioned earlier?,3930,3930,1

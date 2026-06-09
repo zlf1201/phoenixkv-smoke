@@ -1,0 +1,58 @@
+=== by method × top_k ===
+method,top_k,n,exact_match_rate,retrieval_hit_rate,retrieval_precision,wrong_retrieval_rate,target_retrieved_rate,avg_target_rank,avg_hard_neg_retrieved,prediction_contains_target_rate,prediction_contains_hard_negative_rate,confusion_rate
+full_context,1,500,0.97,,,,,,,0.97,0.176,0.008
+full_context,3,500,0.97,,,,,,,0.97,0.176,0.008
+full_context,5,500,0.97,,,,,,,0.97,0.176,0.008
+phoenix_no_rehydrate,1,500,0.0,,,,,,,0.0,0.75,0.75
+phoenix_no_rehydrate,3,500,0.0,,,,,,,0.0,0.75,0.75
+phoenix_no_rehydrate,5,500,0.0,,,,,,,0.0,0.75,0.75
+phoenix_rehydrate_sim,1,500,0.64,0.654,0.654,0.188,0.654,1.0,0.188,0.64,0.278,0.256
+phoenix_rehydrate_sim,3,500,0.824,0.9,0.3,0.974,0.9,1.3311,1.258,0.824,0.37,0.12
+phoenix_rehydrate_sim,5,500,0.852,0.972,0.1944,1.0,0.972,1.5802,2.246,0.852,0.318,0.054
+sliding_window,1,500,0.0,,,,,,,0.0,0.75,0.75
+sliding_window,3,500,0.0,,,,,,,0.0,0.75,0.75
+sliding_window,5,500,0.0,,,,,,,0.0,0.75,0.75
+
+=== rehydrate by anchor_type × top_k ===
+anchor_type,top_k,n,exact_match_rate,retrieval_hit_rate,retrieval_precision,wrong_retrieval_rate,target_retrieved_rate,avg_target_rank,avg_hard_neg_retrieved,prediction_contains_target_rate,prediction_contains_hard_negative_rate,confusion_rate
+code_symbol,1,100,0.12,0.12,0.12,0.24,0.12,1.0,0.24,0.12,0.44,0.44
+code_symbol,3,100,0.68,0.83,0.2766,0.87,0.83,2.1325,0.91,0.68,0.45,0.23
+code_symbol,5,100,0.73,1.0,0.2,1.0,1.0,2.51,1.54,0.73,0.33,0.09
+date,1,100,0.87,0.89,0.89,0.11,0.89,1.0,0.11,0.87,0.11,0.11
+date,3,100,0.99,1.0,0.3333,1.0,1.0,1.11,1.2,0.99,0.01,0.01
+date,5,100,0.86,1.0,0.2,1.0,1.0,1.11,2.0,0.86,0.02,0.02
+entity,1,100,0.39,0.39,0.39,0.46,0.39,1.0,0.46,0.39,0.6,0.6
+entity,3,100,0.8,0.8,0.2666,1.0,0.8,1.55,1.12,0.8,0.44,0.2
+entity,5,100,0.98,0.99,0.198,1.0,0.99,2.2121,2.61,0.98,0.3,0.02
+number,1,100,0.83,0.87,0.87,0.13,0.87,1.0,0.13,0.83,0.19,0.13
+number,3,100,0.72,0.87,0.29,1.0,0.87,1.0,1.87,0.72,0.35,0.13
+number,5,100,0.73,0.87,0.174,1.0,0.87,1.0,2.87,0.73,0.46,0.13
+preference,1,100,0.99,1.0,1.0,0.0,1.0,1.0,0.0,0.99,0.05,0.0
+preference,3,100,0.93,1.0,0.3333,1.0,1.0,1.0,1.19,0.93,0.6,0.03
+preference,5,100,0.96,1.0,0.2,1.0,1.0,1.0,2.21,0.96,0.48,0.01
+
+"=== confused samples (rehydrate, top_k=5) ==="
+sample_id,anchor_type,prediction,answer,hard_neg_in_pred
+code_symbol_013,code_symbol,"It seems like the initial context was about a utility called `resolve_recall_query` and a key function `rehydrate_context` in a different module. However,",parse_anchor_tokens,1
+code_symbol_015,code_symbol,"It seems like the text you provided is a collection of words and phrases rather than actual code symbols or a specific function name. The phrase ""resolve_recall_query""",build_cold_index,1
+code_symbol_018,code_symbol,"Based on your earlier messages, it seems like you were providing various words and phrases rather than specific code symbols or snippets related to the `resolve_recall_query` function",compute_delta_score,1
+code_symbol_043,code_symbol,"Based on your earlier messages, it seems you mentioned several functions and some context around them. The first specific function you brought up was `resolve_recall_query`. However",parse_anchor_tokens,1
+code_symbol_044,code_symbol,"Based on your initial references, the key function you mentioned at the start was `compute_delta_score`. Later, you also mentioned `build_cold_index` and",rehydrate_context,1
+code_symbol_057,code_symbol,It sounds like you were referring to the `parse_anchor_tokens` function earlier. Could you please confirm if that's correct or if you were thinking of something else,build_cold_index,1
+code_symbol_069,code_symbol,"Based on your initial references, the key function you mentioned at the start was `merge_window_tail`. If you have any more specific details or questions about this function",build_cold_index,1
+code_symbol_083,code_symbol,"Earlier in our conversation, you mentioned that the key function in a different module is named `parse_anchor_tokens`. Is that the function you're referring to? If",resolve_recall_query,1
+code_symbol_087,code_symbol,"Earlier in our conversation, you mentioned that the key function in a different module is named `rehydrate_context`. Is that the function you're referring to? If",build_cold_index,1
+date_021,date,"You mentioned the following deadlines right at the start:
+
+1. 2025-03-16
+2. 2026-",2026-01-25,1
+date_063,date,The first deadline you mentioned was on 2025-11-12. The other dates you provided were 2026-0,2026-01-21,1
+entity_071,entity,"Earlier in our conversation, you mentioned working on a side project with a firm called Cobalt Studios. More recently, you also mentioned that your friend works at a",Pine River Bank,1
+entity_091,entity,"Based on your earlier statements, you mentioned working on a side project with a firm called Falcon Logistics and doing some consulting for them. You also mentioned that your friend",Lyra Foods,1
+number_007,number,"Earlier in our conversation, you mentioned a balance of $7512 and then later added another account with $4116. More recently, you",1744,1
+number_011,number,"Earlier in our conversation, you mentioned a balance of $2571 that you track separately. Then, you also mentioned another account with $793",2760,1
+number_040,number,"Earlier in our conversation, you mentioned a balance of $5859. That's the specific balance you noted initially.",2976,1
+number_045,number,"Earlier in our conversation, you mentioned a few different balances from various accounts. The first one you noted was $9892. Then you mentioned another account",3390,1
+number_047,number,"Earlier in our conversation, you mentioned a balance of $9228 that you track separately. Then, you also mentioned another account with $186",6167,1
+number_048,number,"Earlier in our conversation, you mentioned a specific balance of $9109. This was one of the balances you tracked. Later, you also mentioned another",8137,1
+number_050,number,"Earlier in our conversation, you mentioned a balance of $7251 that you track separately. Then, you also mentioned another account with $877",6083,1

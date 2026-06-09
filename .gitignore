@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data files (generated, not source)
+*.safetensors
+*.bin
+*.pt
+
+# HuggingFace cache
+/data/huggingface_home/
+
+# Virtual environments
+.venv/
+venv/

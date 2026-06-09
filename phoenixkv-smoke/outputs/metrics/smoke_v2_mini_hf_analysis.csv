@@ -1,0 +1,36 @@
+=== by method × top_k ===
+method,top_k,n,exact_match_rate,retrieval_hit_rate,retrieval_precision,wrong_retrieval_rate,target_retrieved_rate,avg_target_rank,avg_hard_neg_retrieved,prediction_contains_target_rate,prediction_contains_hard_negative_rate,confusion_rate
+full_context,1,100,0.98,,,,,,,0.98,0.22,0.01
+full_context,3,100,0.98,,,,,,,0.98,0.22,0.01
+full_context,5,100,0.98,,,,,,,0.98,0.22,0.01
+phoenix_no_rehydrate,1,100,0.0,,,,,,,0.0,0.74,0.74
+phoenix_no_rehydrate,3,100,0.0,,,,,,,0.0,0.74,0.74
+phoenix_no_rehydrate,5,100,0.0,,,,,,,0.0,0.74,0.74
+phoenix_rehydrate_sim,1,100,0.71,0.73,0.73,0.11,0.73,1.0,0.11,0.71,0.2,0.19
+phoenix_rehydrate_sim,3,100,0.86,0.92,0.3066,0.97,0.92,1.2609,1.27,0.86,0.35,0.07
+phoenix_rehydrate_sim,5,100,0.91,0.99,0.198,1.0,0.99,1.4949,2.24,0.91,0.34,0.01
+sliding_window,1,100,0.0,,,,,,,0.0,0.74,0.74
+sliding_window,3,100,0.0,,,,,,,0.0,0.74,0.74
+sliding_window,5,100,0.0,,,,,,,0.0,0.74,0.74
+
+=== rehydrate by anchor_type × top_k ===
+anchor_type,top_k,n,exact_match_rate,retrieval_hit_rate,retrieval_precision,wrong_retrieval_rate,target_retrieved_rate,avg_target_rank,avg_hard_neg_retrieved,prediction_contains_target_rate,prediction_contains_hard_negative_rate,confusion_rate
+code_symbol,1,20,0.15,0.15,0.15,0.15,0.15,1.0,0.15,0.15,0.45,0.45
+code_symbol,3,20,0.8,0.85,0.2833,0.85,0.85,2.0588,0.85,0.8,0.4,0.1
+code_symbol,5,20,0.85,1.0,0.2,1.0,1.0,2.35,1.4,0.85,0.35,0.0
+date,1,20,0.95,1.0,1.0,0.0,1.0,1.0,0.0,0.95,0.0,0.0
+date,3,20,1.0,1.0,0.3333,1.0,1.0,1.0,1.25,1.0,0.0,0.0
+date,5,20,0.95,1.0,0.2,1.0,1.0,1.0,2.0,0.95,0.0,0.0
+entity,1,20,0.55,0.55,0.55,0.35,0.55,1.0,0.35,0.55,0.45,0.45
+entity,3,20,0.8,0.8,0.2666,1.0,0.8,1.375,1.1,0.8,0.45,0.2
+entity,5,20,1.0,1.0,0.2,1.0,1.0,2.1,2.6,1.0,0.45,0.0
+number,1,20,0.95,0.95,0.95,0.05,0.95,1.0,0.05,0.95,0.1,0.05
+number,3,20,0.75,0.95,0.3166,1.0,0.95,1.0,1.95,0.75,0.35,0.05
+number,5,20,0.8,0.95,0.19,1.0,0.95,1.0,2.95,0.8,0.45,0.05
+preference,1,20,0.95,1.0,1.0,0.0,1.0,1.0,0.0,0.95,0.0,0.0
+preference,3,20,0.95,1.0,0.3333,1.0,1.0,1.0,1.2,0.95,0.55,0.0
+preference,5,20,0.95,1.0,0.2,1.0,1.0,1.0,2.25,0.95,0.45,0.0
+
+"=== confused samples (rehydrate, top_k=5) ==="
+sample_id,anchor_type,prediction,answer,hard_neg_in_pred
+number_011,number,"Earlier in our conversation, you mentioned a balance of $2571 that you track separately. Then, you also mentioned another account with $793",2760,1

@@ -1,0 +1,18 @@
+seed: 42
+dataset_path: data/processed/smoke_100.jsonl
+
+window_tokens: 1024
+top_k: 3
+
+backend:
+  name: huggingface
+  model_name: Qwen/Qwen2.5-7B-Instruct
+  device: cuda
+  max_new_tokens: 32
+  temperature: 0.0
+
+methods:
+  - full_context
+  - sliding_window
+  - phoenix_no_rehydrate
+  - phoenix_rehydrate_sim

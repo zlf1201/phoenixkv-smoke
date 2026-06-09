@@ -1,0 +1,13 @@
+sample_id,anchor_type,method,prediction,answer,exact_match,retrieval_hit,prompt_tokens_approx,extra_tokens
+number_000,number,full_context,Your account balance mentioned earlier was 2824 dollars.,2824,1,,132,0
+number_000,number,sliding_window,Your account balance mentioned earlier was 2824 dollars.,2824,1,,132,0
+number_000,number,phoenix_no_rehydrate,Your account balance mentioned earlier was 2824 dollars.,2824,1,,132,0
+number_000,number,phoenix_rehydrate_sim,The account balance you mentioned earlier is 2824 dollars.,2824,1,1,166,34
+number_001,number,full_context,Your account balance is 2424 dollars.,2424,1,,140,0
+number_001,number,sliding_window,Your account balance is 2424 dollars.,2424,1,,140,0
+number_001,number,phoenix_no_rehydrate,Your account balance is 2424 dollars.,2424,1,,140,0
+number_001,number,phoenix_rehydrate_sim,The account balance you mentioned earlier is 2424 dollars.,2424,1,1,177,37
+number_002,number,full_context,Your account balance that you mentioned earlier was 1434 dollars.,1434,1,,140,0
+number_002,number,sliding_window,Your account balance that you mentioned earlier was 1434 dollars.,1434,1,,140,0
+number_002,number,phoenix_no_rehydrate,Your account balance that you mentioned earlier was 1434 dollars.,1434,1,,140,0
+number_002,number,phoenix_rehydrate_sim,The account balance you mentioned earlier is 1434 dollars.,1434,1,1,173,33

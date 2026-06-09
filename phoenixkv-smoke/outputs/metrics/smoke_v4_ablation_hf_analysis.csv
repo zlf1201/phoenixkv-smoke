@@ -1,0 +1,36 @@
+=== overall ===
+method,n,exact_match_rate,confusion_rate,avg_extra_tokens
+full_context,500,0.97,0.008,1233.6
+sliding_window,500,0.0,0.75,0.0
+phoenix_no_rehydrate,500,0.0,0.75,0.0
+phoenix_rehydrate_sim,500,0.852,0.054,91.7
+phoenix_rehydrate_structured,500,0.912,0.006,184.4
+phoenix_rehydrate_type_adaptive,500,0.998,0.002,182.5
+phoenix_rehydrate_type_adaptive_no_candidate,500,0.962,0.012,153.8
+phoenix_rehydrate_type_adaptive_candidate_only,500,0.56,0.414,113.3
+
+=== by anchor_type EM ===
+method,code_symbol,date,entity,number,preference
+phoenix_no_rehydrate,0.0,0.0,0.0,0.0,0.0
+phoenix_rehydrate_sim,0.73,0.86,0.98,0.73,0.96
+phoenix_rehydrate_structured,0.85,1.0,1.0,1.0,0.71
+phoenix_rehydrate_type_adaptive,0.99,1.0,1.0,1.0,1.0
+phoenix_rehydrate_type_adaptive_no_candidate,1.0,0.99,1.0,1.0,0.82
+phoenix_rehydrate_type_adaptive_candidate_only,0.77,0.53,0.03,0.49,0.98
+
+=== error_type distribution ===
+method,error_type,count
+phoenix_no_rehydrate,model_refusal_or_uncertain,116
+phoenix_no_rehydrate,hard_negative_confusion,375
+phoenix_no_rehydrate,other,9
+phoenix_rehydrate_sim,model_refusal_or_uncertain,31
+phoenix_rehydrate_sim,hard_negative_confusion,13
+phoenix_rehydrate_sim,format_mismatch,13
+phoenix_rehydrate_sim,target_not_retrieved,14
+phoenix_rehydrate_sim,other,3
+phoenix_rehydrate_structured,other,41
+phoenix_rehydrate_structured,hard_negative_confusion,3
+phoenix_rehydrate_type_adaptive,hard_negative_confusion,1
+phoenix_rehydrate_type_adaptive_no_candidate,other,19
+phoenix_rehydrate_type_adaptive_candidate_only,other,219
+phoenix_rehydrate_type_adaptive_candidate_only,format_mismatch,1

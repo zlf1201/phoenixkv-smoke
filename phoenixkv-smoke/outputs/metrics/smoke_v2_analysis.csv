@@ -1,0 +1,67 @@
+=== accuracy by method ===
+method,n,exact_match_rate,retrieval_hit_rate,retrieval_precision,wrong_retrieval_rate,avg_extra_tokens
+full_context,4500,1.0,,,,1062.9
+phoenix_no_rehydrate,4500,0.0,,,,0.0
+phoenix_rehydrate_sim,4500,0.842,0.842,0.3828,0.7207,54.2
+sliding_window,4500,0.0,,,,0.0
+
+=== accuracy by anchor_type ===
+anchor_type,n,exact_match_rate
+code_symbol,3600,0.4125
+date,3600,0.4908
+entity,3600,0.4317
+number,3600,0.4675
+preference,3600,0.5
+
+=== accuracy by method × anchor_type ===
+method,anchor_type,n,exact_match_rate
+full_context,code_symbol,900,1.0
+full_context,date,900,1.0
+full_context,entity,900,1.0
+full_context,number,900,1.0
+full_context,preference,900,1.0
+phoenix_no_rehydrate,code_symbol,900,0.0
+phoenix_no_rehydrate,date,900,0.0
+phoenix_no_rehydrate,entity,900,0.0
+phoenix_no_rehydrate,number,900,0.0
+phoenix_no_rehydrate,preference,900,0.0
+phoenix_rehydrate_sim,code_symbol,900,0.65
+phoenix_rehydrate_sim,date,900,0.9633
+phoenix_rehydrate_sim,entity,900,0.7267
+phoenix_rehydrate_sim,number,900,0.87
+phoenix_rehydrate_sim,preference,900,1.0
+sliding_window,code_symbol,900,0.0
+sliding_window,date,900,0.0
+sliding_window,entity,900,0.0
+sliding_window,number,900,0.0
+sliding_window,preference,900,0.0
+
+=== accuracy by method × window_tokens ===
+method,window_tokens,n,exact_match_rate,retrieval_hit_rate,retrieval_precision,wrong_retrieval_rate
+full_context,512,1500,1.0,,,
+full_context,1024,1500,1.0,,,
+full_context,2048,1500,1.0,,,
+phoenix_no_rehydrate,512,1500,0.0,,,
+phoenix_no_rehydrate,1024,1500,0.0,,,
+phoenix_no_rehydrate,2048,1500,0.0,,,
+phoenix_rehydrate_sim,512,1500,0.842,0.842,0.3828,0.7207
+phoenix_rehydrate_sim,1024,1500,0.842,0.842,0.3828,0.7207
+phoenix_rehydrate_sim,2048,1500,0.842,0.842,0.3828,0.7207
+sliding_window,512,1500,0.0,,,
+sliding_window,1024,1500,0.0,,,
+sliding_window,2048,1500,0.0,,,
+
+=== accuracy by method × top_k ===
+method,top_k,n,exact_match_rate,retrieval_hit_rate,retrieval_precision,wrong_retrieval_rate
+full_context,1,1500,1.0,,,
+full_context,3,1500,1.0,,,
+full_context,5,1500,1.0,,,
+phoenix_no_rehydrate,1,1500,0.0,,,
+phoenix_no_rehydrate,3,1500,0.0,,,
+phoenix_no_rehydrate,5,1500,0.0,,,
+phoenix_rehydrate_sim,1,1500,0.654,0.654,0.654,0.188
+phoenix_rehydrate_sim,3,1500,0.9,0.9,0.3,0.974
+phoenix_rehydrate_sim,5,1500,0.972,0.972,0.1944,1.0
+sliding_window,1,1500,0.0,,,
+sliding_window,3,1500,0.0,,,
+sliding_window,5,1500,0.0,,,
